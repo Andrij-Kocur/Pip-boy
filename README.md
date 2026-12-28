@@ -22,9 +22,18 @@ A Fallout-inspired Pip-Boy interface built in LabVIEW, with a green-on-black sta
 
 ### Tabs
 
-Main, Inv, Data, Map, Zone details, Radio, Player Stats, Weather forecast, Enemy encounters and Pip-boy details.
+This describes the design of the project; some features may still be in progress.
 
-The **Main** tab has three sub-tabs: **Status**, **Special** and **Perk**.
+| Tab | Contents |
+|---|---|
+| Main | The most important player information: status, S.P.E.C.I.A.L. stats and perk allocation |
+| Inv | Armour, weapons, food and miscellaneous items. Equipment can be changed here, and the Main screen updates to match |
+| Data | Quests, companion data and general player information |
+| Radio | Select which station to play |
+| Weather forecast | Current weather, temperature and time, plus the forecast |
+| Enemy encounters | Enemy encounters and their details |
+
+The front panel also has Map, Zone details, Player Stats and Pip-boy details tabs.
 
 ### Status screen
 
@@ -45,6 +54,10 @@ The **Main** tab has three sub-tabs: **Status**, **Special** and **Perk**.
 | Trauma buttons | Inflict head, arm, leg or body trauma |
 | Knob (0–10) | Selects a numeric value |
 | EXIT | Stops the application |
+
+## Data storage
+
+The project’s data is designed to be stored in CSV files, so it can be edited without changing the VI. Keep the column layout the same when editing, and save the files as CSV.
 
 ## Project files
 
