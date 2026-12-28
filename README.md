@@ -4,7 +4,7 @@ A Fallout-inspired Pip-Boy interface built in LabVIEW, with a green-on-black sta
 
 ## Screenshot
 
-![Pip-Boy Main tab showing the Status screen and control panel](images/pip-boy-status.png)
+![Pip-Boy Main tab showing the Status screen and control panel](pip-boy-status.png)
 
 ## Requirements
 
