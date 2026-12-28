@@ -1,0 +1,20 @@
+Name;Signal Range;Description / Purpose
+Diamond City Radio;All map;Main Commonwealth music station. Hosted by Travis Miles. Provides music, news, and immersion.
+Classical Radio;All map;Continuous classical music. No host. Pure ambience.
+Radio Freedom;Large;Minutemen command station. Broadcasts settlement alerts, attacks, and radiant quests.
+Military Frequency AF95;Medium;Brotherhood of Steel distress call. Leads to Paladin Danse and BoS questline. Very important early-game signal.
+Reconnaissance Signal Theta;Weak;Brotherhood of Steel recon team signal. Leads to fallen patrol locations.
+Emergency Frequency RJ1138;Weak;Associated with Railroad-related events depending on progression.
+Vault-Tec Distress Signal;Weak;Typically tied to Vault-Tec themed encounters or DLC areas.
+Generic Distress Signals;Short;Numerous environmental story signals. Often lead to dead NPCs, small loot scenes, or mini-stories.
+Automatron Distress Signal;Medium;Starts Automatron DLC questline involving Ada and the Mechanist.
+Vault 88 Radio Beacon;Medium;Leads to Vault 88 settlement questline (Vault-Tec Workshop DLC).
+Nuka-World Radio;Large;Raider-themed station providing atmosphere and quest flavor.
+Vault 88 Radio Beacon;All map;Leads to Vault 88 questline and settlement building.
+;;
+;;
+;;
+;;
+;;
+;;
+Vault-Tec Distress Signal;Weak;Typically tied to Vault-Tec themed encounters or DLC areas.
