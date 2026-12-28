@@ -1,0 +1,47 @@
+Type;Name;HP Change;Radiation;Duration;Weight;Quantity
+F;Blamco Mac & Cheese;20;5;Instant;0.5;1
+F;Cram;20;5;Instant;0.5;1
+F;Dandy Boy Apples;20;5;Instant;0.5;1
+F;Fancy Lads Snack Cakes;20;5;Instant;0.5;1
+F;InstaMash;20;5;Instant;0.5;1
+F;Salisbury Steak;20;5;Instant;0.5;1
+F;Sugar Bombs;20;15;Instant;0.5;1
+F;Potato Crisps;20;5;Instant;0.5;1
+F;Moldy Food;5;10;Instant;0.5;1
+F;Raw Brahmin Meat;15;10;Instant;1.0;1
+F;Brahmin Steak;25;0;Instant;1.0;1
+F;Grilled Radstag;30;0;Instant;1.0;1
+F;Mutt Chops;25;0;Instant;1.0;1
+F;Mirelurk Meat;30;0;Instant;1.0;1
+F;Mirelurk Cake;45;0;Instant;1.0;1
+F;Yao Guai Roast;40;0;Instant;1.0;1
+F;Iguana on a Stick;25;5;Instant;1.0;1
+F;Radroach Meat;15;5;Instant;1.0;1
+F;Deathclaw Steak;45;0;Instant;1.0;1
+F;Fried Fog Crawler;45;0;Instant;1.0;1
+F;Grilled Hermit Crab;50;0;Instant;1.0;1
+F;Nuka-Dog;35;5;Instant;0.8;1
+B;Purified Water;40;0;Instant;0.5;1
+B;Dirty Water;15;5;Instant;0.5;1
+B;Nuka-Cola;30;10;Instant;0.5;1
+B;Nuka-Cola Cherry;35;10;Instant;0.5;1
+B;Nuka-Cola Quantum;100;25;Instant;0.5;1
+B;Nuka-Cola Victory;35;10;Instant;0.5;1
+B;Nuka-Cola Wild;35;10;Instant;0.5;1
+B;Nuka-Cola Quartz;35;10;Instant;0.5;1
+B;Nuka-Cola Dark;35;10;10 sec;0.5;1
+B;Nuka-Cola Orange;35;10;Instant;0.5;1
+B;Nuka-Cola Grape;35;10;Instant;0.5;1
+B;Nuka-Cola Cranberry;35;10;Instant;0.5;1
+B;Vim!;35;10;Instant;0.5;1
+B;Vim! Quartz;50;10;Instant;0.5;1
+B;Beer;20;5;60 sec;0.5;1
+B;Vodka;20;5;60 sec;0.5;1
+B;Whiskey;25;5;60 sec;0.5;1
+B;Rum;20;5;60 sec;0.5;1
+B;Refreshingly Clean Beverage;50;0;Instant;0.5;1
+B;Refreshing Beverage;40;0;Instant;0.5;1
+B;Stimpak;100;0;Instant;0.1;1
+B;Antibiotics;0;0;Instant;0.1;1
+B;RadAway;0;-300;Instant;0.1;1
+B;Rad-X;0;0;10 min;0.1;1

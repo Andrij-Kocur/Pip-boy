@@ -1,0 +1,41 @@
+Enemy Name;HP;Weapon;Level Range;Damage;Weaknesses;Fighting Style;Amount encountered;Killed;Description
+Raider;50-500;Pipe weapons, melee weapons, molotovs;1-50+;5-50;Physical damage, headshots;Mixed melee/ranged;300+;150-300;Common human enemies occupying ruins, camps, and roads throughout the Commonwealth.
+Raider Psycho;120-450;Automatic pipe rifles, shotguns;10-50+;15-60;Explosives and VATS targeting;Aggressive ranged;100+;50-120;More aggressive and dangerous raider variant with better weapons and armor.
+Raider Survivalist;200-500;Combat rifles, grenades;20-50+;25-75;Armor piercing weapons;Tactical ranged;50+;20-60;High-level raiders using advanced combat tactics and gear.
+Gunner;100-600;Combat rifles, laser weapons;10-60+;15-80;Explosives and sniper attacks;Organized ranged combat;200+;80-200;Professional mercenary soldiers with military equipment and strong coordination.
+Gunner Commander;300-900;Assault rifles, missile launchers;25-70+;40-120;Critical hits and explosives;Tactical commander;20+;30-Oct;Elite Gunner officers heavily equipped with advanced armor and weapons.
+Super Mutant;160-1200;Boards, miniguns, missile launchers;10-70+;20-120;Energy weapons, headshots;Aggressive melee/ranged;200+;100-250;Large mutated humanoids with high durability and brute-force combat tactics.
+Super Mutant Suicider;120-450;Mini nuke;15-60+;250-1000;Shoot mini nuke arm;Suicide charge;40+;20-40;Extremely dangerous mutant carrying live nuclear explosives.
+Super Mutant Behemoth;2000-5000;Massive melee attacks;30-80+;150-300;Heavy weapons and explosives;Slow melee tank;40+;08-Mar;Giant super mutant capable of devastating close-range attacks.
+Feral Ghoul;35-400;Claws and bites;1-50+;5-45;Headshots, fire;Fast melee swarm;300+;150-350;Irradiated zombie-like humans that attack rapidly in groups.
+Glowing One;300-1200;Radiation bursts and melee;15-70+;25-100;Ballistic damage;Radiation melee;30+;30-Oct;Powerful radioactive ghoul capable of healing nearby ghouls.
+Synth Generation 1;60-300;Laser pistols;5-50+;10-40;Ballistic weapons;Basic ranged;150+;70-150;Basic humanoid robots produced by the Institute.
+Synth Generation 2;120-500;Institute laser rifles;10-60+;15-60;EMP and ballistic weapons;Tactical ranged;100+;50-120;More advanced Institute combat synths with improved AI.
+Synth Courser;500-1500;Advanced laser weaponry;30-80+;50-150;Critical hits and mines;Elite hunter;100+;15-May;Highly advanced synth assassins used by the Institute.
+Mirelurk;80-600;Claws and shell attacks;5-60+;10-70;Attacks to face;Defensive melee;150+;60-120;Crab-like mutated creatures with armored shells.
+Mirelurk Hunter;250-1000;Acid spit and claws;15-70+;30-90;Explosives and energy;Ranged/melee hybrid;40+;15-40;Stronger mirelurks capable of ranged acid attacks.
+Mirelurk Queen;1500-4000;Acid spray, spawning hatchlings;25-80+;80-200;Heavy explosives;Area denial;40+;08-Mar;Massive apex mirelurk creature often guarding nests.
+Deathclaw;500-3000;Massive claws;15-80+;80-250;Armor piercing and mines;Fast melee predator;20-40;25-Oct;One of the deadliest wasteland predators with immense strength and speed.
+Alpha Deathclaw;1200-4000;Enhanced claws;35-90+;120-300;Heavy explosives;Aggressive melee;100+;08-Mar;Elite deathclaw variant with higher aggression and survivability.
+Yao Guai;250-1500;Claws and mauling;10-70+;30-120;Mines and ranged weapons;Fast melee;40+;15-35;Mutated bears known for powerful charges and heavy damage.
+Radscorpion;200-1200;Poison stinger;10-70+;25-100;Energy weapons;Burrow ambush melee;40+;15-35;Giant mutated scorpions capable of underground ambush attacks.
+Bloatfly;20-150;Acid larvae projectiles;1-40+;25-May;Any ballistic weapon;Weak ranged insect;100+;50-120;Flying mutated insects that attack from range.
+Bloodbug;30-300;Blood draining proboscis;1-50+;8-40;Shotguns and fire;Fast melee flyer;120+;60-150;Giant mosquito-like insects capable of draining health.
+Stingwing;50-400;Poison stinger;5-60+;10-50;Automatic weapons;Fast flying melee;80+;40-80;Highly aggressive flying insect with poison attacks.
+Molerat;40-250;Bite attacks;1-40+;30-May;Melee weapons;Burrow ambush;150+;80-160;Burrowing mutated rodents commonly found underground.
+Mutant Hound;100-500;Bite attacks;10-60+;15-50;Headshots;Fast melee;60+;25-60;Dogs bred and mutated by super mutants for combat.
+Protectron;100-600;Laser or melee attacks;1-50+;10-60;EMP and energy damage;Slow ranged;100+;40-90;Common pre-war security and service robots.
+Assaultron;300-1500;Laser face beam, blades;20-80+;50-200;Leg crippling and EMP;Fast melee/ranged;30+;25-Oct;Deadly high-speed combat robot with devastating laser attacks.
+Sentry Bot;800-3000;Miniguns, missiles;20-80+;60-250;Fusion core targeting;Heavy ranged tank;20+;15-May;Heavily armored military robot equipped with overwhelming firepower.
+Mr. Handy / Gutsy;80-600;Flamers, lasers;1-60+;10-70;Ballistic weapons;Hovering ranged;100+;40-100;Floating utility and combat robots from before the war.
+Turret;50-500;Machine guns, lasers;1-60+;5-80;Explosives;Stationary ranged;200+;80-180;Automated defense systems found in buildings and military areas.
+Triggerman;80-400;Submachine guns;5-40+;10-50;Shotguns;Human ranged;80+;30-70;Organized mafia-style criminals operating in Boston.
+Children of Atom Zealot;120-700;Radiation weapons;15-70+;20-90;Ballistic weapons;Fanatical ranged;60+;20-50;Religious cultists worshipping radiation and nuclear devastation.
+Rust Devil;150-700;Energy weapons, robots;15-60+;20-80;Ballistic and explosives;Mixed combat;60+;20-50;Raider faction specializing in robot salvage and modification.
+Trapper;120-800;Harpoons, shotguns;25-70+;20-100;Long-range combat;Ambush ranged;80+;30-70;Savage Far Harbor raiders adapted to island survival.
+Angler;400-1800;Energy lure attacks;25-70+;40-120;Ballistic weapons;Ambush ranged;20+;20-May;Camouflaged Far Harbor sea creatures with bioluminescent attacks.
+Fog Crawler;1500-5000;Massive claws;35-90+;100-250;Explosives and heavy weapons;Fast melee tank;10+;10-Mar;One of the most dangerous creatures in Far Harbor.
+Gatorclaw;1000-4000;Claws and bites;30-90+;80-220;Explosives;Aggressive melee;15+;15-May;Hybrid creature combining deathclaw and reptilian DNA in Nuka-World.
+Nukalurk;300-1200;Irradiated claws;30-80+;30-100;Energy weapons;Defensive melee;20+;20-May;Nuka-Cola irradiated mirelurk variants found in Nuka-World.
+Cave Cricket;200-1200;Piercing bites;30-80+;40-120;Explosives;Swarm melee;40+;15-40;Surprisingly deadly oversized crickets with armor penetration.
+Hermit Crab;800-3000;Crushing claws;30-80+;80-200;Heavy weapons;Defensive ambush;10+;10-Mar;Giant crab using vans and debris as protective shells.

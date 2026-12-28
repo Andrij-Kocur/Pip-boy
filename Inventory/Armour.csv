@@ -1,0 +1,95 @@
+Item Name;Slot;Physical;Energy;Radiation;Weight
+Iron Helmet;H;10;0;0;3.5
+Iron Chest Plate;B;20;0;0;12.0
+Iron Left Arm;L;8;0;0;4.5
+Iron Right Arm;R;8;0;0;4.5
+Iron Left Leg;LL;10;0;0;6.0
+Iron Right Leg;RL;10;0;0;6.0
+Leather Helmet;H;7;7;0;2.0
+Leather Chest Piece;B;15;15;0;8.0
+Leather Left Arm;L;10;10;0;3.5
+Leather Right Arm;R;10;10;0;3.5
+Leather Left Leg;LL;12;12;0;4.5
+Leather Right Leg;RL;12;12;0;4.5
+Metal Helmet;H;12;4;0;5.0
+Metal Chest Plate;B;30;10;0;20.0
+Metal Left Arm;L;15;5;0;10.0
+Metal Right Arm;R;15;5;0;10.0
+Metal Left Leg;LL;20;6;0;12.0
+Metal Right Leg;RL;20;6;0;12.0
+Combat Helmet;H;15;15;0;4.0
+Combat Chest Armor;B;35;35;0;20.0
+Combat Left Arm;L;20;20;0;8.0
+Combat Right Arm;R;20;20;0;8.0
+Combat Left Leg;LL;25;25;0;10.0
+Combat Right Leg;RL;25;25;0;10.0
+Synth Helmet;H;10;20;0;3.0
+Synth Chest Piece;B;30;40;0;15.0
+Synth Left Arm;L;15;20;0;6.0
+Synth Right Arm;R;15;20;0;6.0
+Synth Left Leg;LL;20;25;0;8.0
+Synth Right Leg;RL;20;25;0;8.0
+Marine Armor Helmet;H;19;19;10;6.0
+Marine Armor Chest;B;46;46;19;30.0
+Marine Left Arm;L;23;23;10;11.0
+Marine Right Arm;R;23;23;10;11.0
+Marine Left Leg;LL;28;28;12;13.0
+Marine Right Leg;RL;28;28;12;13.0
+Vault 111 Jumpsuit;F;5;5;5;1.0
+Vault-Tec Lab Coat;F;0;0;5;1.5
+Road Leathers;F;5;5;0;3.0
+Military Fatigues;F;5;5;0;2.0
+BOS Uniform;F;5;5;0;3.0
+T-45 Power Armor Helmet;P;100;100;45;10.0
+T-45 Power Armor Torso;P;420;420;150;40.0
+T-45 Power Armor Arm;P;120;120;45;12.0
+T-45 Power Armor Leg;P;140;140;60;15.0
+T-60 Power Armor Helmet;P;120;120;60;10.0
+T-60 Power Armor Torso;P;500;500;200;40.0
+X-01 Power Armor Helmet;P;140;140;80;10.0
+X-01 Power Armor Torso;P;560;560;250;40.0
+Oswald's Tophat;H;0;0;0;1.0
+Agatha's Dress Hat;H;0;0;0;1.0
+Lorenzo's Crown;H;0;0;50;5.0
+Synth Field Helmet;H;10;20;0;3.0
+Marine Tactical Helmet;H;19;19;10;6.0
+Recon Marine Helmet;H;19;19;10;6.0
+Assault Marine Helmet;H;19;19;10;6.0
+Silver Shroud Costume;B;15;15;15;3.0
+Silver Shroud Costume (Upgraded);F;30;30;30;3.0
+Grognak Costume;F;25;0;0;8.0
+Mechanist's Armor;F;72;72;0;10.0
+Kellogg's Outfit;F;30;30;0;5.0
+MacCready's Duster;F;30;30;0;5.0
+Maxson's Battlecoat;F;40;40;0;8.0
+Preston Garvey's Outfit;F;15;15;0;3.0
+Colonial Duster;F;20;20;0;4.0
+General's Uniform;F;20;20;0;4.0
+Desdemona's Outfit;F;15;15;0;3.0
+Tattered Rags;F;5;5;0;1.0
+Hancock's Outfit;F;30;30;0;4.0
+Longfellow's Coat;F;30;30;10;4.0
+Porter Gage's Armor;F;45;45;10;12.0
+Destroyer's Chest Piece;B;37;37;0;20.0
+Destroyer's Left Arm;L;20;20;0;8.0
+Destroyer's Right Arm;R;20;20;0;8.0
+Destroyer's Left Leg;LL;25;25;0;10.0
+Destroyer's Right Leg;RL;25;25;0;10.0
+Champion Chest Piece;B;37;37;0;20.0
+Champion Left Arm;L;20;20;0;8.0
+Champion Right Arm;R;20;20;0;8.0
+Champion Left Leg;LL;25;25;0;10.0
+Champion Right Leg;RL;25;25;0;10.0
+Captain's Hat Outfit;B;0;0;0;1.0
+Captain's Hat;H;0;0;0;1.0
+Sea Captain's Hat;H;0;0;0;1.0
+Far Harbor Fisherman's Hat;H;0;0;0;1.0
+Recon Marine Helmet (Legendary);H;19;19;10;6.0
+Recon Marine Chest Piece (Legendary);B;46;46;19;30.0
+Recon Marine Left Arm (Legendary);L;23;23;10;11.0
+Recon Marine Right Arm (Legendary);R;23;23;10;11.0
+Recon Marine Left Leg (Legendary);LL;28;28;12;13.0
+Recon Marine Right Leg (Legendary);RL;28;28;12;13.0
+Nuka-Girl Rocketsuit;F;20;20;20;8.0
+Oswald the Outrageous Outfit;F;25;25;10;5.0
+Shroud Costume (Fully Upgraded);F;45;45;45;3.0

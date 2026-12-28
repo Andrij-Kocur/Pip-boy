@@ -1,0 +1,58 @@
+Weapon Name;Fire Rate;Physical;Energy;Radiation;Ammunition
+10mm Pistol;Medium;18;0;0;12
+10mm SMG;Very Fast;19;0;0;48
+Pipe Pistol;Medium;13;0;0;6
+Pipe Revolver;Slow;18;0;0;6
+Pipe Bolt-Action;Slow;34;0;0;1
+Deliverer;Fast;25;0;0;16
+.44 Pistol;Slow;48;0;0;6
+Western Revolver;Slow;62;0;0;6
+Submachine Gun;Very Fast;19;0;0;45
+Combat Rifle;Medium;33;0;0;20
+Combat Shotgun;Medium;50;0;0;8
+Double-Barrel Shotgun;Slow;45;0;0;2
+Hunting Rifle;Slow;37;0;0;5
+Radium Rifle;Medium;30;0;15;20
+Assault Rifle;Fast;30;0;0;30
+Handmade Rifle;Fast;45;0;0;30
+Lever Action Rifle;Medium;45;0;0;5
+Gauss Rifle;Very Slow;110;0;0;5
+Minigun;Very Fast;8;0;0;500
+Gatling Laser;Very Fast;0;13;0;500
+Missile Launcher;Very Slow;150;0;0;1
+Fat Man;Very Slow;468;0;0;1
+Broadsider;Very Slow;150;0;0;1
+Flare Gun;Very Slow;0;0;0;1
+Laser Pistol;Medium;0;30;0;30
+Laser Rifle;Medium;0;33;0;30
+Laser Musket;Slow;0;30;0;1
+Institute Laser;Medium;0;30;0;30
+Plasma Pistol;Medium;0;40;0;16
+Plasma Rifle;Medium;0;45;0;16
+Gamma Gun;Medium;0;0;50;6
+Cryolator;Fast;20;0;0;25
+Railway Rifle;Slow;30;0;0;10
+Junk Jet;Slow;40;0;0;1
+Syringer Rifle;Very Slow;0;0;0;1
+Flamer;Very Fast;35;0;0;100
+Tesla Rifle;Fast;0;66;0;15
+Alien Blaster;Fast;0;50;0;42
+Harpoon Gun;Slow;150;0;0;1
+Automatic Laser Musket;Fast;0;30;0;6
+Power Fist;Fast;25;0;0;N/A
+Deathclaw Gauntlet;Medium;35;0;0;N/A
+Machete;Fast;28;0;0;N/A
+Combat Knife;Very Fast;25;0;0;N/A
+Baseball Bat;Medium;35;0;0;N/A
+Super Sledge;Slow;40;0;0;N/A
+Sledgehammer;Slow;40;0;0;N/A
+Board;Medium;20;0;0;N/A
+Tire Iron;Medium;25;0;0;N/A
+Pickman’s Blade;Very Fast;28;0;0;N/A
+Shishkebab;Fast;35;0;0;N/A
+Ripper;Very Fast;30;0;0;N/A
+Mr. Handy Buzz Blade;Very Fast;22;0;0;N/A
+Chinese Officer Sword;Fast;35;0;0;N/A
+Sheepsquatch Staff;Slow;65;0;0;N/A
+Thirst Zapper;Slow;0;0;0;1
+Nuka-Nuke Launcher;Very Slow;468;0;0;1

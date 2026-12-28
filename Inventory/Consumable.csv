@@ -1,0 +1,20 @@
+Name;Effect;Duration;Weight;Quantity
+Buffout;+2 STR, +2 END, +65 Max HP;5 min;0.1;1
+Buffjet;Slows time, +2 STR, +2 END;15 sec;0.1;1
+Calmex;Improved stealth, bonus sneak damage;10 min;0.1;1
+Daddy-O;+2 INT, +2 CHA, -1 STR;10 min;0.1;1
+Day Tripper;+3 CHA, +3 LCK, -1 STR;6 min;0.1;1
+Fury;+50% melee damage, damage resistance;3 min;0.1;1
+Jet;Slows time;15 sec;0.1;1
+Jet Fuel;Slows time longer;30 sec;0.1;1
+Med-X;+25 Damage Resistance;5 min;0.1;1
+Overdrive;+25% crit damage, chance for crits;3 min;0.1;1
+Psycho;+25% damage, +25 Damage Resistance;5 min;0.1;1
+Psycho Jet;Psycho + Jet effects;15 sec;0.1;1
+Psycho Buff;Psycho + Buffout effects;5 min;0.1;1
+Ultra Jet;Extended Jet slow time;45 sec;0.1;1
+X-Cell;+2 all SPECIAL stats;2 min;0.1;1
+Mentats;+2 INT, +2 PER;5 min;0.1;1
+Berry Mentats;Highlights living targets, +5 INT;5 min;0.1;1
+Grape Mentats;Better prices, +5 CHA;10 min;0.1;1
+Orange Mentats;+5 PER;5 min;0.1;1

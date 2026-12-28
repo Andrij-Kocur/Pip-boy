@@ -1,0 +1,88 @@
+Strength ;;
+;;
+Iron Fist;Unarmed attacks do more damage;5
+Big Leagues;Melee weapons do more damage;5
+Armorer;Craft better armor mods;4
+Blacksmith;Craft melee weapon mods;3
+Heavy Gunner;Heavy guns do more damage;5
+Strong Back;Carry more and gain movement benefits;5
+Steady Aim;Improved hip-fire accuracy;2
+Basher;Gun bashing does more damage;4
+;;
+Perception;;
+;;
+Pickpocket;Easier to steal items;4
+Rifleman;Non-automatic rifles do more damage;5
+Awareness;View enemy resistances in VATS;2
+Locksmith;Pick advanced locks;4
+Demolition Expert;Explosives do more damage;4
+Night Person;Bonuses at night;2
+Refractor;Increased energy resistance;5
+Sniper;Improved accuracy and headshots in VATS;3
+Penetrator;VATS shots pass through cover;2
+Concentrated Fire;Increased accuracy on same target in VATS;3
+;;
+Endurance;;
+;;
+Toughness;Increased damage resistance;5
+Lead Belly;Take less radiation from food/drink;3
+Life Giver;Gain more health and health regen;3
+Chem Resistant;Reduced addiction chance;2
+Aquaboy/Aquagirl;No radiation from swimming;2
+Rad Resistant;Increased radiation resistance;4
+Adamantium Skeleton;Reduced limb damage;3
+Cannibal;Eat human corpses for benefits;3
+Ghoulish;Radiation heals you;4
+Solar Powered;Bonuses in sunlight;3
+;;
+Charisma;;
+;;
+Cap Collector;Better buying and selling prices;3
+Lady Killer / Black Widow;Deal more damage and get dialogue bonuses;3
+Lone Wanderer;Bonuses when traveling without a companion;4
+Attack Dog;Dogmeat bonuses;4
+Animal Friend;Pacify animals;3
+Local Leader;Build settlements and supply lines;2
+Party Boy / Party Girl;Alcohol bonuses;3
+Inspirational;Companions deal more damage and can’t hurt you;3
+Wasteland Whisperer;Pacify creatures;3
+Intimidation;Pacify humans;3
+;;
+Intelligence;;
+;;
+V.A.N.S.;Shows path to objectives;2
+Medic;Stimpaks and RadAway more effective;4
+Gun Nut;Craft gun mods;4
+Hacker;Hack advanced terminals;4
+Scrapper;Salvage rare components;3
+Science!;Craft high-tech mods;4
+Chemist;Chems last longer;4
+Robotics Expert;Hack and control robots;3
+Nuclear Physicist;Fusion cores last longer;3
+Nerd Rage!;Damage boost at low health;3
+;;
+Agility;;
+;;
+Gunslinger;Non-automatic pistols do more damage;5
+Commando;Automatic weapons do more damage;5
+Sneak;Harder to detect while sneaking;5
+Mister Sandman;Silenced weapons do more damage;3
+Action Boy / Action Girl;Faster AP regeneration;3
+Moving Target;Damage resistance while sprinting;3
+Ninja;Sneak attack damage increased;3
+Quick Hands;Faster reloads;2
+Blitz;Melee VATS distance increased;2
+Gun Fu;Bonus damage switching targets in VATS;3
+;;
+Luck;;
+;;
+Fortune Finder;Find more caps;4
+Scrounger;Find more ammo;4
+Bloody Mess;Chance enemies explode;4
+Mysterious Stranger;Stranger appears in VATS;4
+Idiot Savant;Random XP boosts;3
+Better Criticals;Critical hits do more damage;3
+Critical Banker;Store multiple critical hits;4
+Grim Reaper’s Sprint;Kills restore AP;3
+Four Leaf Clover;Chance to gain critical hits;4
+Ricochet;Chance bullets ricochet back;3
